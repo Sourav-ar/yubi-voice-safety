@@ -2,7 +2,7 @@
 
 Candidate Name: Sourav choudhary  
 Institution & Roll Identifier: VIT | 23BCE0784  
-GitHub Repository Link:  
+GitHub Repository Link: https://github.com/Sourav-ar/yubi-voice-safety/tree/main
 Target Commit Hash: 
 
 ## 1. Problem Definition
